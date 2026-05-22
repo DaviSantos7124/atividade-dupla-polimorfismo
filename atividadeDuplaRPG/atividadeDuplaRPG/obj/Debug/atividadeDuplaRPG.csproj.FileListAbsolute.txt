@@ -1,0 +1,7 @@
+C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.csprojAssemblyReference.cache
+C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.csproj.CoreCompileInputs.cache
+C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\atividadeDuplaRPG.exe.config
+C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\atividadeDuplaRPG.exe
+C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\atividadeDuplaRPG.pdb
+C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.exe
+C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.pdb
