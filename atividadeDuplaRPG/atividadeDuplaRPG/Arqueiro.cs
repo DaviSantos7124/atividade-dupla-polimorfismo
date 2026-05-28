@@ -8,6 +8,10 @@ namespace atividadeDuplaRPG
 {
     class Arqueiro : Personagem
     {
+        public Arqueiro(string nome, int nivel, int vida, double dano, string tipoAtaque)
+            : base(nome, nivel, vida, dano, tipoAtaque) { }
+        public Arqueiro() : base() { }
+
         public override string atacar()
         {
             double danodoAtaque = calcularDano();

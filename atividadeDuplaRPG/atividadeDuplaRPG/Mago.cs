@@ -8,6 +8,9 @@ namespace atividadeDuplaRPG
 {
     class Mago : Personagem
     {
+        public Mago(string nome, int nivel, int vida, double dano, string tipoAtaque)
+        : base(nome, nivel, vida, dano, tipoAtaque) { }
+        public Mago() : base() { }
         public override string atacar()
         {
             double danodoAtaque = calcularDano();

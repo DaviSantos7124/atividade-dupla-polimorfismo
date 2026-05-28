@@ -5,3 +5,10 @@ C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\ativid
 C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\atividadeDuplaRPG.pdb
 C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.exe
 C:\Users\davis\source\repos\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.pdb
+C:\Users\brenn\Downloads\atividade-dupla-polimorfismo-main\atividade-dupla-polimorfismo-main\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\atividadeDuplaRPG.exe.config
+C:\Users\brenn\Downloads\atividade-dupla-polimorfismo-main\atividade-dupla-polimorfismo-main\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\atividadeDuplaRPG.exe
+C:\Users\brenn\Downloads\atividade-dupla-polimorfismo-main\atividade-dupla-polimorfismo-main\atividadeDuplaRPG\atividadeDuplaRPG\bin\Debug\atividadeDuplaRPG.pdb
+C:\Users\brenn\Downloads\atividade-dupla-polimorfismo-main\atividade-dupla-polimorfismo-main\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.csproj.AssemblyReference.cache
+C:\Users\brenn\Downloads\atividade-dupla-polimorfismo-main\atividade-dupla-polimorfismo-main\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.csproj.CoreCompileInputs.cache
+C:\Users\brenn\Downloads\atividade-dupla-polimorfismo-main\atividade-dupla-polimorfismo-main\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.exe
+C:\Users\brenn\Downloads\atividade-dupla-polimorfismo-main\atividade-dupla-polimorfismo-main\atividadeDuplaRPG\atividadeDuplaRPG\obj\Debug\atividadeDuplaRPG.pdb
