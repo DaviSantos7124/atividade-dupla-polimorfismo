@@ -42,6 +42,7 @@ namespace atividadeDuplaRPG
             Console.WriteLine(arqueiro.atacar());
             Console.WriteLine(arqueiro.usarHabilidade());
             Console.WriteLine("-----------------------------");
+            Console.ReadKey();
 
         }
     }
